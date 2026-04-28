@@ -1,0 +1,24 @@
+// Mapowanie: 1=Bristol, 2=Brighton, 3=London
+// Mapowanie: 1=A, 2=B, 3=C, 4=D, 5=E
+
+Benefit = [
+    [10, 15, 10, 20, 5],  // Bristol
+    [10, 20, 15, 15, 15], // Brighton
+    [0, 0, 0, 0, 0]       // London (brak korzyści z relokacji)
+];
+
+// Ilość komunikacji C_ik (w tysiącach jednostek)
+CommQty = [
+    [0.0, 0.0, 1.0, 1.5, 0.0],
+    [0.0, 0.0, 1.4, 1.2, 0.0],
+    [1.0, 1.4, 0.0, 0.0, 2.0],
+    [1.5, 1.2, 0.0, 0.0, 0.7],
+    [0.0, 0.0, 2.0, 0.7, 0.0]
+];
+
+// Koszt jednostkowy komunikacji D_jl 
+CommCost = [
+    [5, 14, 13], // Bristol do Brighton, Londyn
+    [14, 5, 9],  // Brighton do Bristol, Londyn
+    [13, 9, 10]  // London do Bristol, Brighton
+];
